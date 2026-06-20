@@ -1,0 +1,1273 @@
+{
+  "nodes": [
+    {
+      "id": "gleam_cli::Command::run",
+      "label": "Command::run",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 100
+    },
+    {
+      "id": "gleam_cli::main",
+      "label": "gleam_cli::main",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 100
+    },
+    {
+      "id": "gleam_core::build::package_compiler::PackageCompiler<IO>::compile",
+      "label": "PackageCompiler<IO>::compile",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 88
+    },
+    {
+      "id": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile_gleam_package",
+      "label": "ProjectCompiler<IO>::compile_gleam_package",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 88
+    },
+    {
+      "id": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile",
+      "label": "ProjectCompiler<IO>::compile",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 88
+    },
+    {
+      "id": "gleam_cli::build::main_with_warnings",
+      "label": "build::main_with_warnings",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 88
+    },
+    {
+      "id": "gleam_core::codegen::Erlang::render",
+      "label": "Erlang::render",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 34
+    },
+    {
+      "id": "gleam_core::erlang::module",
+      "label": "erlang::module",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 31
+    },
+    {
+      "id": "gleam_core::build::package_compiler::analyse",
+      "label": "package_compiler::analyse",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 25
+    },
+    {
+      "id": "gleam_core::analyse::ModuleAnalyzer<A>::infer_module",
+      "label": "ModuleAnalyzer<A>::infer_module",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 24
+    },
+    {
+      "id": "gleam_core::analyse::ModuleAnalyzerConstructor<A>::infer_module",
+      "label": "ModuleAnalyzerConstructor<A>::infer_module",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 24
+    },
+    {
+      "id": "gleam_core::erlang::module_document",
+      "label": "erlang::module_document",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 21
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_statements",
+      "label": "ExprTyper::infer_statements",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 15
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_or_error",
+      "label": "ExprTyper::infer_or_error",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 15
+    },
+    {
+      "id": "gleam_core::build::package_loader::PackageLoader<IO>::run",
+      "label": "PackageLoader<IO>::run",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 15
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::scoped",
+      "label": "ExprTyper::scoped",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 14
+    },
+    {
+      "id": "gleam_core::erlang::statement_sequence",
+      "label": "erlang::statement_sequence",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 14
+    },
+    {
+      "id": "gleam_core::type_::environment::Environment::in_new_scope",
+      "label": "Environment::in_new_scope",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 13
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_fn_with_known_types",
+      "label": "ExprTyper::infer_fn_with_known_types",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 12
+    },
+    {
+      "id": "gleam_cli::fs::write_bytes",
+      "label": "fs::write_bytes",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 12
+    },
+    {
+      "id": "gleam_core::pretty::Document::to_pretty_string",
+      "label": "Document::to_pretty_string",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 9
+    },
+    {
+      "id": "gleam_cli::dependencies::dependency_manager::DependencyManager<Telem,P>::resolve_and_download_versions",
+      "label": "DependencyManager<Telem,P>::resolve_and_download_versions",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 9
+    },
+    {
+      "id": "gleam_cli::dependencies::resolve_and_download",
+      "label": "dependencies::resolve_and_download",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 9
+    },
+    {
+      "id": "gleam_cli::build::download_dependencies",
+      "label": "build::download_dependencies",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 9
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::parse_function",
+      "label": "Parser<T>::parse_function",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 8
+    },
+    {
+      "id": "gleam_core::build::module_loader::read_source",
+      "label": "module_loader::read_source",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 8
+    },
+    {
+      "id": "gleam_core::build::module_loader::ModuleLoader<IO>::load::_{{closure}}",
+      "label": "load::_{{closure}}",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 8
+    },
+    {
+      "id": "gleam_core::build::module_loader::ModuleLoader<IO>::load",
+      "label": "ModuleLoader<IO>::load",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 8
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::parse_expression_unit",
+      "label": "Parser<T>::parse_expression_unit",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::erlang::expr",
+      "label": "erlang::expr",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::io::TarUnpacker::unpack",
+      "label": "TarUnpacker::unpack",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::parse::parse_module",
+      "label": "parse::parse_module",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::hex::Downloader::extract_package_from_cache",
+      "label": "Downloader::extract_package_from_cache",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::hex::Downloader::ensure_package_in_build_directory::_{{closure}}",
+      "label": "ensure_package_in_build_directory::_{{closure}}",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 7
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer",
+      "label": "ExprTyper::infer",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 6
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_clause",
+      "label": "ExprTyper::infer_clause",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 6
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::parse_expression_inner",
+      "label": "Parser<T>::parse_expression_inner",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 6
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::next_tok",
+      "label": "Parser<T>::next_tok",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 5
+    },
+    {
+      "id": "gleam_core::erlang::erlang_error",
+      "label": "erlang::erlang_error",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 5
+    },
+    {
+      "id": "gleam_core::build::package_loader::GleamFile::is_gleam_path",
+      "label": "GleamFile::is_gleam_path",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 5
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::parse_statement_seq",
+      "label": "Parser<T>::parse_statement_seq",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 4
+    },
+    {
+      "id": "gleam_core::pretty::Document::eco_string",
+      "label": "Document::eco_string",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 4
+    },
+    {
+      "id": "gleam_cli::fs::canonicalise",
+      "label": "fs::canonicalise",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 4
+    },
+    {
+      "id": "gleam_core::io::DirWalker::next_file",
+      "label": "DirWalker::next_file",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 4
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::unify",
+      "label": "PatternTyper::unify",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::pretty::Document::append",
+      "label": "Document::append",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::pretty::Document::surround",
+      "label": "Document::surround",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::erlang::let_",
+      "label": "erlang::let_",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::config::PackageConfig::is_internal_module",
+      "label": "PackageConfig::is_internal_module",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::build::native_file_copier::NativeFileCopier<IO>::copy_files",
+      "label": "NativeFileCopier<IO>::copy_files",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::build::native_file_copier::NativeFileCopier<IO>::run",
+      "label": "NativeFileCopier<IO>::run",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::build::package_compiler::PackageCompiler<IO>::copy_project_native_files",
+      "label": "PackageCompiler<IO>::copy_project_native_files",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 3
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_fn",
+      "label": "ExprTyper::infer_fn",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::infer_multi_pattern",
+      "label": "PatternTyper::infer_multi_pattern",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::exhaustiveness::Compiler::split_and_compile_with_pivot_var",
+      "label": "Compiler::split_and_compile_with_pivot_var",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_call_argument",
+      "label": "ExprTyper::infer_call_argument",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::exhaustiveness::Compiler::compile",
+      "label": "Compiler::compile",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_bit_segment",
+      "label": "ExprTyper::infer_bit_segment",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::exhaustiveness::CaseToCompile::compile",
+      "label": "CaseToCompile::compile",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::do_infer_call_with_known_fun",
+      "label": "ExprTyper::do_infer_call_with_known_fun",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::do_infer_call",
+      "label": "ExprTyper::do_infer_call",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::environment::Environment::close_scope",
+      "label": "Environment::close_scope",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::infer_call",
+      "label": "ExprTyper::infer_call",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::maybe_one",
+      "label": "Parser<T>::maybe_one",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::erlang::clause",
+      "label": "erlang::clause",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::create_node_and_maybe_shadow",
+      "label": "ReferenceTracker::create_node_and_maybe_shadow",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::create_node",
+      "label": "ReferenceTracker::create_node",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::erlang::assign_to_variable",
+      "label": "erlang::assign_to_variable",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::register_value",
+      "label": "ReferenceTracker::register_value",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::pretty::fits",
+      "label": "pretty::fits",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::codegen::ErlangApp::render",
+      "label": "ErlangApp::render",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 2
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::insert_variable",
+      "label": "PatternTyper::insert_variable",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::infer_single_pattern",
+      "label": "PatternTyper::infer_single_pattern",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::set_subject_variable_variant",
+      "label": "PatternTyper::set_subject_variable_variant",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::exhaustiveness::Compiler::split_branches",
+      "label": "Compiler::split_branches",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::parse_int_value",
+      "label": "parse::parse_int_value",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::bit_array::type_options",
+      "label": "bit_array::type_options",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::lexer::Lexer<T>::lex_decimal_or_int_number",
+      "label": "Lexer<T>::lex_decimal_or_int_number",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::list",
+      "label": "erlang::list",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::environment::Environment::handle_unused_variables",
+      "label": "Environment::handle_unused_variables",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::pattern::PatternTyper::register_variables",
+      "label": "PatternTyper::register_variables",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::parse_bit_array_segment",
+      "label": "Parser<T>::parse_bit_array_segment",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::series_of",
+      "label": "Parser<T>::series_of",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::expression::ExprTyper::check_case_exhaustiveness",
+      "label": "ExprTyper::check_case_exhaustiveness",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::pattern::PatternPrinter::print",
+      "label": "PatternPrinter::print",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::ast::untyped::UntypedExpr::location",
+      "label": "UntypedExpr::location",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::expect_expression",
+      "label": "Parser<T>::expect_expression",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::bit_array_expression_options",
+      "label": "erlang::bit_array_expression_options",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::get_or_create_node",
+      "label": "ReferenceTracker::get_or_create_node",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::parse::Parser<T>::expect_one",
+      "label": "Parser<T>::expect_one",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::bit_array_expression_segment",
+      "label": "erlang::bit_array_expression_segment",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::register_type_reference",
+      "label": "ReferenceTracker::register_type_reference",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::Env::local_var_name",
+      "label": "Env::local_var_name",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::float",
+      "label": "erlang::float",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::string_inner",
+      "label": "erlang::string_inner",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::hydrator::Hydrator::type_from_ast",
+      "label": "Hydrator::type_from_ast",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::mark_entity_as_used",
+      "label": "ReferenceTracker::mark_entity_as_used",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::Env::next_local_var_name",
+      "label": "Env::next_local_var_name",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::binop_exprs",
+      "label": "erlang::binop_exprs",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::wrap_arguments",
+      "label": "erlang::wrap_arguments",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::reference::ReferenceTracker::unused",
+      "label": "ReferenceTracker::unused",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::TypePrinter::print",
+      "label": "TypePrinter::print",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::TypePrinter::print_type_app",
+      "label": "TypePrinter::print_type_app",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::call_graph::into_dependency_order",
+      "label": "call_graph::into_dependency_order",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::type_::environment::Environment::handle_unused",
+      "label": "Environment::handle_unused",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::erlang::doc_attribute",
+      "label": "erlang::doc_attribute",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::beam_compiler::BeamCompiler::spawn",
+      "label": "BeamCompiler::spawn",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::beam_compiler::BeamCompiler::compile",
+      "label": "BeamCompiler::compile",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_core::build::Module::attach_doc_and_module_comments",
+      "label": "Module::attach_doc_and_module_comments",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::fs::read",
+      "label": "fs::read",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::dependencies::LocalPackages::extra_local_packages",
+      "label": "LocalPackages::extra_local_packages",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::config::read",
+      "label": "config::read",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    },
+    {
+      "id": "gleam_cli::dependencies::remove_extra_packages",
+      "label": "dependencies::remove_extra_packages",
+      "type": "function",
+      "source": "dynamic",
+      "weight": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "gleam_cli::Command::run",
+      "target": "gleam_cli::main",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 100
+    },
+    {
+      "source": "gleam_core::build::package_compiler::PackageCompiler<IO>::compile",
+      "target": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile_gleam_package",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 88
+    },
+    {
+      "source": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile_gleam_package",
+      "target": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 88
+    },
+    {
+      "source": "gleam_core::build::project_compiler::ProjectCompiler<IO>::compile",
+      "target": "gleam_cli::build::main_with_warnings",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 88
+    },
+    {
+      "source": "gleam_core::analyse::ModuleAnalyzer<A>::infer_module",
+      "target": "gleam_core::analyse::ModuleAnalyzerConstructor<A>::infer_module",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 24
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_statements",
+      "target": "gleam_core::type_::expression::ExprTyper::scoped",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 12
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::scoped",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_fn_with_known_types",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 12
+    },
+    {
+      "source": "gleam_cli::dependencies::dependency_manager::DependencyManager<Telem,P>::resolve_and_download_versions",
+      "target": "gleam_cli::dependencies::resolve_and_download",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 9
+    },
+    {
+      "source": "gleam_cli::dependencies::resolve_and_download",
+      "target": "gleam_cli::build::download_dependencies",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 9
+    },
+    {
+      "source": "gleam_core::build::module_loader::read_source",
+      "target": "gleam_core::build::module_loader::ModuleLoader<IO>::load::_{{closure}}",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 8
+    },
+    {
+      "source": "gleam_core::build::module_loader::ModuleLoader<IO>::load::_{{closure}}",
+      "target": "gleam_core::build::module_loader::ModuleLoader<IO>::load",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 8
+    },
+    {
+      "source": "gleam_core::io::TarUnpacker::unpack",
+      "target": "gleam_core::hex::Downloader::extract_package_from_cache",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 7
+    },
+    {
+      "source": "gleam_core::hex::Downloader::extract_package_from_cache",
+      "target": "gleam_core::hex::Downloader::ensure_package_in_build_directory::_{{closure}}",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 7
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::parse_expression_unit",
+      "target": "gleam_core::parse::Parser<T>::parse_expression_inner",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 6
+    },
+    {
+      "source": "gleam_cli::fs::canonicalise",
+      "target": "gleam_core::io::DirWalker::next_file",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 4
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::next_tok",
+      "target": "gleam_core::parse::Parser<T>::parse_expression_unit",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 3
+    },
+    {
+      "source": "gleam_core::erlang::expr",
+      "target": "gleam_core::erlang::let_",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 3
+    },
+    {
+      "source": "gleam_core::build::native_file_copier::NativeFileCopier<IO>::copy_files",
+      "target": "gleam_core::build::native_file_copier::NativeFileCopier<IO>::run",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 3
+    },
+    {
+      "source": "gleam_core::build::native_file_copier::NativeFileCopier<IO>::run",
+      "target": "gleam_core::build::package_compiler::PackageCompiler<IO>::copy_project_native_files",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 3
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_statements",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_or_error",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_or_error",
+      "target": "gleam_core::type_::expression::ExprTyper::infer",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_clause",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_or_error",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_or_error",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_statements",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::scoped",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_fn",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::pretty::Document::append",
+      "target": "gleam_core::pretty::Document::surround",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer_fn",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_call_argument",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::exhaustiveness::Compiler::split_and_compile_with_pivot_var",
+      "target": "gleam_core::exhaustiveness::Compiler::compile",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::do_infer_call_with_known_fun",
+      "target": "gleam_core::type_::expression::ExprTyper::do_infer_call",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::do_infer_call",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_call",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::next_tok",
+      "target": "gleam_core::parse::Parser<T>::maybe_one",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::create_node_and_maybe_shadow",
+      "target": "gleam_core::reference::ReferenceTracker::create_node",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::create_node",
+      "target": "gleam_core::reference::ReferenceTracker::register_value",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_cli::fs::write_bytes",
+      "target": "gleam_core::codegen::ErlangApp::render",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 2
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::insert_variable",
+      "target": "gleam_core::type_::pattern::PatternTyper::unify",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::unify",
+      "target": "gleam_core::type_::pattern::PatternTyper::infer_single_pattern",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::infer_single_pattern",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_statements",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::expression::ExprTyper::infer",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_clause",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::set_subject_variable_variant",
+      "target": "gleam_core::type_::pattern::PatternTyper::unify",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::unify",
+      "target": "gleam_core::type_::pattern::PatternTyper::infer_multi_pattern",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::exhaustiveness::Compiler::split_branches",
+      "target": "gleam_core::exhaustiveness::Compiler::split_and_compile_with_pivot_var",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::infer_multi_pattern",
+      "target": "gleam_core::type_::expression::ExprTyper::infer_clause",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::parse_int_value",
+      "target": "gleam_core::parse::lexer::Lexer<T>::lex_decimal_or_int_number",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::pretty::Document::surround",
+      "target": "gleam_core::erlang::list",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::lexer::Lexer<T>::lex_decimal_or_int_number",
+      "target": "gleam_core::parse::Parser<T>::next_tok",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::parse_function",
+      "target": "gleam_core::parse::Parser<T>::parse_expression_unit",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::erlang::list",
+      "target": "gleam_core::erlang::expr",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::parse_expression_unit",
+      "target": "gleam_core::parse::Parser<T>::parse_bit_array_segment",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::parse_expression_inner",
+      "target": "gleam_core::parse::Parser<T>::series_of",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::exhaustiveness::CaseToCompile::compile",
+      "target": "gleam_core::type_::expression::ExprTyper::check_case_exhaustiveness",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::type_::pattern::PatternTyper::register_variables",
+      "target": "gleam_core::type_::pattern::PatternTyper::infer_multi_pattern",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::pretty::Document::surround",
+      "target": "gleam_core::erlang::pattern::PatternPrinter::print",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::parse_expression_inner",
+      "target": "gleam_core::parse::Parser<T>::expect_expression",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::erlang::let_",
+      "target": "gleam_core::erlang::statement_sequence",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::exhaustiveness::Compiler::compile",
+      "target": "gleam_core::exhaustiveness::CaseToCompile::compile",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::parse::Parser<T>::maybe_one",
+      "target": "gleam_core::parse::Parser<T>::expect_one",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::erlang::bit_array_expression_options",
+      "target": "gleam_core::erlang::bit_array_expression_segment",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::get_or_create_node",
+      "target": "gleam_core::reference::ReferenceTracker::register_type_reference",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::pretty::Document::eco_string",
+      "target": "gleam_core::erlang::Env::local_var_name",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::register_type_reference",
+      "target": "gleam_core::type_::hydrator::Hydrator::type_from_ast",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::erlang::Env::local_var_name",
+      "target": "gleam_core::erlang::Env::next_local_var_name",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::erlang::float",
+      "target": "gleam_core::erlang::binop_exprs",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::pretty::Document::surround",
+      "target": "gleam_core::erlang::wrap_arguments",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::mark_entity_as_used",
+      "target": "gleam_core::reference::ReferenceTracker::unused",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::pretty::Document::eco_string",
+      "target": "gleam_core::erlang::TypePrinter::print_type_app",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_core::reference::ReferenceTracker::unused",
+      "target": "gleam_core::type_::environment::Environment::handle_unused",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_cli::beam_compiler::BeamCompiler::spawn",
+      "target": "gleam_cli::beam_compiler::BeamCompiler::compile",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_cli::fs::read",
+      "target": "gleam_cli::config::read",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    },
+    {
+      "source": "gleam_cli::dependencies::LocalPackages::extra_local_packages",
+      "target": "gleam_cli::dependencies::remove_extra_packages",
+      "type": "calls",
+      "confidence": "EXTRACTED",
+      "weight": 1
+    }
+  ]
+}

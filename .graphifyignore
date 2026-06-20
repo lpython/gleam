@@ -1,0 +1,30 @@
+# Rust insta snapshot files — 4030 files of test output, not source code
+**/*.snap
+**/*.snap.new
+
+# Binary and archive files
+**/*.tar
+**/*.woff2
+**/*.png
+**/*.beam
+
+# Minified/vendored assets — no semantic value
+**/*.min.js
+**/*.min.css
+
+# Dependency lock and build artifacts
+Cargo.lock
+/target/
+node_modules/
+
+# License text files — not code
+licences/
+
+# Changelog docs — historical, not architectural
+changelog/
+
+# Compiler test snapshots directories (redundant with *.snap above, but explicit)
+**/snapshots/
+
+# Binary font assets bundled with docs template
+compiler-core/templates/docs-fonts/
